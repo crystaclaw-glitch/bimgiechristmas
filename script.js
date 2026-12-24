@@ -31,7 +31,7 @@ async function onOpen(){await sleep(500);await say('Halo bimbul.! 👋');await s
 function menu(){const o=[];if(!done.l)o.push(['Hadiah apa?',letter]);if(!done.g)o.push(['Main game 🎁',game]);if(!done.t)o.push(['Nyalain lampu pohon ✨',lights]);o.length?chips(o):finale()}
 async function letter(){done.l=1;await say('Oke, ini ya…');
  await say(`<p>Bimbulll,</p>
-<p>Makasih ya udah bertahan sama aku sejauhhhh ini. Thank you for staying by my side all this time, dari Christmas tahun lalu sampai akhirnya kita bisa celebrate Christmas and New Year together again this year.</p>
+<p>Makasih ya udah hadir dan jadi bagian dari hidup aku. Thank you for staying by my side all this time. Senang rasanya karena tahun ini akhirnya kita bisa celebrate Christmas and New Year together for the very first time. Semoga ini jadi awal dari banyak Christmas dan New Year lainnya yang bisa kita rayakan bersama di tahun-tahun berikutnya.</p>
 <p>Janji ya, stay healthy and happy terus sama aku, biar kita masih bisa celebrate Christmas berikutnya bareng-bareng. Semoga di Christmas tahun ini dan menyambut New Year yang baru, bimbulku selalu dilimpahi rezeki, endless happiness, dan segala hal baik yang selama ini kamu harapkan.</p>
 <p>May life always be kind to you, and may we have many more Christmases to celebrate together.</p>
 <p>Merry Christmas, sayangku!<br>— Jaggie</p>`,{cls:'hw',wait:900});
@@ -48,4 +48,4 @@ async function lights(){done.t=1;await say('Pohonnya masih gelap nih. Bantuin ny
  await new Promise(res=>{const d=el('b st',tree(1));M.append(d);down();let n=0;d.querySelectorAll('.bulb').forEach(b=>b.onclick=ev=>{if(b.classList.contains('on'))return;b.classList.add('on');burst(ev.clientX,ev.clientY);if(++n==8)setTimeout(res,500)})});
  await say('Nyala semuaa ✨ cantik ya');menu()}
 async function finale(){await say('Udah kebuka semua ya…');await say('sekali lagi: Selamat Natal, Albim ❤️');await say('makasih udah jadi anak baik. sampai ketemu tahun depan!');
- chips([['Makasih jugaa gantenggg! 🥰',async()=>{await say('hehe sama-sama bimbulll')}]])}
+ chips([['Makasih sayanggg! 🥰',async()=>{await say('hehe sama-sama bimbulll')}]])}
